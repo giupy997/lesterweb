@@ -1,17 +1,17 @@
 {
- "updatedAt": "2026-12-04T04:38:50Z",
- "block": 65843749,
+ "updatedAt": "2026-12-04T13:57:34Z",
+ "block": 66011379,
  "market": {
-  "priceUsd": "0.00004820",
+  "priceUsd": "0.00004680",
   "priceNative": "0.000001187",
-  "marketCap": 47611,
+  "marketCap": 46231,
   "liquidity": {
-   "base": 163105692,
-   "quote": 193.7285,
-   "usd": 15724.96
+   "base": 163108207,
+   "quote": 193.7255,
+   "usd": 15269.65
   },
   "volume": {
-   "h24": 1133.83
+   "h24": 828.52
   },
   "txns": {
    "m5": {
@@ -27,19 +27,19 @@
     "sells": 0
    },
    "h24": {
-    "buys": 5,
-    "sells": 8
+    "buys": 2,
+    "sells": 6
    }
   },
   "priceChange": {
-   "h24": 24.05
+   "h24": 17.18
   }
  },
  "chain": {
   "supply": 987674855.2390574,
   "burned": 12325144.760942522,
   "burnPot": 0.0,
-  "eligible": 815043278.8308747
+  "eligible": 815040737.869628
  },
  "curve": {
   "buys": 97,
@@ -51,8 +51,8 @@
   "burned": 4571533.97771972
  },
  "pool": {
-  "taxedSwaps": 821,
-  "taxedTokens": 30400952.52536289,
+  "taxedSwaps": 822,
+  "taxedTokens": 30400977.93497536,
   "harvests": 303,
   "toHolders": 5.21801425,
   "buybacks": 1,
@@ -152,7 +152,7 @@
   }
  ],
  "state": {
-  "scannedTo": 65843749,
+  "scannedTo": 66011379,
   "curve": {
    "buys": 97,
    "sells": 41,
@@ -161,8 +161,8 @@
    "buybackQuote": "154413943"
   },
   "pool": {
-   "taxedSwaps": 821,
-   "taxedTokens": "30400952525362890698239717",
+   "taxedSwaps": 822,
+   "taxedTokens": "30400977934975358091825263",
    "harvests": 303,
    "toHolders": "521801425",
    "toTreasury": "991423164",
