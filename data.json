@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-06T10:39:14Z",
- "block": 66815874,
+ "updatedAt": "2026-12-06T18:53:23Z",
+ "block": 66964121,
  "market": {
   "priceUsd": "0.00003986",
   "priceNative": "0.000001211",
@@ -11,9 +11,7 @@
    "usd": 12883.04
   },
   "volume": {
-   "h24": 854.97,
-   "h6": 29.87,
-   "h1": 29.87
+   "h24": 279.17
   },
   "txns": {
    "m5": {
@@ -21,22 +19,20 @@
     "sells": 0
    },
    "h1": {
-    "buys": 1,
-    "sells": 1
+    "buys": 0,
+    "sells": 0
    },
    "h6": {
-    "buys": 1,
-    "sells": 1
+    "buys": 0,
+    "sells": 0
    },
    "h24": {
-    "buys": 6,
-    "sells": 10
+    "buys": 4,
+    "sells": 4
    }
   },
   "priceChange": {
-   "h1": 1.05,
-   "h6": 1.05,
-   "h24": 9.85
+   "h24": 3.27
   }
  },
  "chain": {
@@ -156,7 +152,7 @@
   }
  ],
  "state": {
-  "scannedTo": 66815874,
+  "scannedTo": 66964121,
   "curve": {
    "buys": 97,
    "sells": 41,
