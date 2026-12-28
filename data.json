@@ -1,47 +1,51 @@
 {
- "updatedAt": "2026-12-28T00:57:32Z",
- "block": 76145365,
+ "updatedAt": "2026-12-28T07:58:08Z",
+ "block": 76271549,
  "market": {
-  "priceUsd": "0.0001522",
-  "priceNative": "0.000003653",
-  "marketCap": 146733,
+  "priceUsd": "0.0001436",
+  "priceNative": "0.000003547",
+  "marketCap": 138465,
   "liquidity": {
-   "base": 96741047,
-   "quote": 353.4282,
-   "usd": 29449.71
+   "base": 98169893,
+   "quote": 348.3041,
+   "usd": 28205.7
   },
   "volume": {
-   "h24": 645.28,
-   "h6": 446.31
+   "h24": 840.72,
+   "h6": 244.75,
+   "h1": 209.14,
+   "m5": 209.14
   },
   "txns": {
    "m5": {
     "buys": 0,
-    "sells": 0
+    "sells": 2
    },
    "h1": {
     "buys": 0,
-    "sells": 0
+    "sells": 2
    },
    "h6": {
-    "buys": 2,
-    "sells": 7
+    "buys": 1,
+    "sells": 4
    },
    "h24": {
-    "buys": 8,
-    "sells": 13
+    "buys": 4,
+    "sells": 17
    }
   },
   "priceChange": {
-   "h6": -7.31,
-   "h24": -3.71
+   "m5": -5.65,
+   "h1": -5.65,
+   "h6": -5.21,
+   "h24": -10.64
   }
  },
  "chain": {
-  "supply": 980351153.8508085,
-  "burned": 19648846.14919158,
+  "supply": 980346448.0682594,
+  "burned": 19653551.931740686,
   "burnPot": 0.0,
-  "eligible": 874086296.6439952
+  "eligible": 872652744.9219781
  },
  "curve": {
   "buys": 97,
@@ -53,57 +57,21 @@
   "burned": 4571533.97771972
  },
  "pool": {
-  "taxedSwaps": 4325,
-  "taxedTokens": 59693683.44275647,
-  "harvests": 1138,
-  "toHolders": 34.01900839,
+  "taxedSwaps": 4329,
+  "taxedTokens": 59712506.5729529,
+  "harvests": 1141,
+  "toHolders": 34.03576367,
   "buybacks": 1,
   "buybackQuote": 0.10427329,
-  "burned": 15077312.171471858
+  "burned": 15082017.954020966
  },
  "cashback": {
-  "total": 35.66742133,
+  "total": 35.68417661,
   "claimed": 5.0210731,
   "claims": 77,
   "wallets": 34
  },
  "recent": [
-  {
-   "type": "cashback",
-   "block": 75825484,
-   "amount": 0.00234065,
-   "ts": 1798355472
-  },
-  {
-   "type": "burn",
-   "block": 75825484,
-   "amount": 621.7611227300844,
-   "ts": 1798355472
-  },
-  {
-   "type": "cashback",
-   "block": 75914655,
-   "amount": 0.0010027,
-   "ts": 1798373306
-  },
-  {
-   "type": "burn",
-   "block": 75914655,
-   "amount": 265.7655041550877,
-   "ts": 1798373306
-  },
-  {
-   "type": "cashback",
-   "block": 75937840,
-   "amount": 0.00683075,
-   "ts": 1798377943
-  },
-  {
-   "type": "burn",
-   "block": 75937840,
-   "amount": 1783.4827846965,
-   "ts": 1798377943
-  },
   {
    "type": "cashback",
    "block": 76040201,
@@ -151,10 +119,46 @@
    "block": 76119442,
    "amount": 2299.6647087084443,
    "ts": 1798414264
+  },
+  {
+   "type": "cashback",
+   "block": 76145698,
+   "amount": 0.00188372,
+   "ts": 1798419515
+  },
+  {
+   "type": "burn",
+   "block": 76145698,
+   "amount": 519.375,
+   "ts": 1798419515
+  },
+  {
+   "type": "cashback",
+   "block": 76236581,
+   "amount": 0.00211413,
+   "ts": 1798437691
+  },
+  {
+   "type": "burn",
+   "block": 76236581,
+   "amount": 580.2884790298453,
+   "ts": 1798437691
+  },
+  {
+   "type": "cashback",
+   "block": 76270511,
+   "amount": 0.01275743,
+   "ts": 1798444477
+  },
+  {
+   "type": "burn",
+   "block": 76270511,
+   "amount": 3606.1190700780726,
+   "ts": 1798444477
   }
  ],
  "state": {
-  "scannedTo": 76145365,
+  "scannedTo": 76271549,
   "curve": {
    "buys": 97,
    "sells": 41,
@@ -163,18 +167,18 @@
    "buybackQuote": "154413943"
   },
   "pool": {
-   "taxedSwaps": 4325,
-   "taxedTokens": "59693683442756462642783945",
-   "harvests": 1138,
-   "toHolders": "3401900839",
-   "toTreasury": "6463613256",
+   "taxedSwaps": 4329,
+   "taxedTokens": "59712506572952894315961502",
+   "harvests": 1141,
+   "toHolders": "3403576367",
+   "toTreasury": "6466796764",
    "buybacks": 1,
    "buybackQuote": "10427329"
   },
   "burn": {
    "curve": "4571533977719720244712300",
-   "pool": "15077312171471858927967998",
-   "events": 1145
+   "pool": "15082017954020966846262387",
+   "events": 1148
   },
   "claims": {
    "n": 77,
@@ -217,42 +221,6 @@
    ]
   },
   "recent": [
-   {
-    "type": "cashback",
-    "block": 75825484,
-    "amount": 0.00234065,
-    "ts": 1798355472
-   },
-   {
-    "type": "burn",
-    "block": 75825484,
-    "amount": 621.7611227300844,
-    "ts": 1798355472
-   },
-   {
-    "type": "cashback",
-    "block": 75914655,
-    "amount": 0.0010027,
-    "ts": 1798373306
-   },
-   {
-    "type": "burn",
-    "block": 75914655,
-    "amount": 265.7655041550877,
-    "ts": 1798373306
-   },
-   {
-    "type": "cashback",
-    "block": 75937840,
-    "amount": 0.00683075,
-    "ts": 1798377943
-   },
-   {
-    "type": "burn",
-    "block": 75937840,
-    "amount": 1783.4827846965,
-    "ts": 1798377943
-   },
    {
     "type": "cashback",
     "block": 76040201,
@@ -300,6 +268,42 @@
     "block": 76119442,
     "amount": 2299.6647087084443,
     "ts": 1798414264
+   },
+   {
+    "type": "cashback",
+    "block": 76145698,
+    "amount": 0.00188372,
+    "ts": 1798419515
+   },
+   {
+    "type": "burn",
+    "block": 76145698,
+    "amount": 519.375,
+    "ts": 1798419515
+   },
+   {
+    "type": "cashback",
+    "block": 76236581,
+    "amount": 0.00211413,
+    "ts": 1798437691
+   },
+   {
+    "type": "burn",
+    "block": 76236581,
+    "amount": 580.2884790298453,
+    "ts": 1798437691
+   },
+   {
+    "type": "cashback",
+    "block": 76270511,
+    "amount": 0.01275743,
+    "ts": 1798444477
+   },
+   {
+    "type": "burn",
+    "block": 76270511,
+    "amount": 3606.1190700780726,
+    "ts": 1798444477
    }
   ]
  }
