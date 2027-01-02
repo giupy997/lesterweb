@@ -1,19 +1,18 @@
 {
- "updatedAt": "2027-01-01T22:55:42Z",
- "block": 78268814,
+ "updatedAt": "2027-01-02T03:20:40Z",
+ "block": 78348311,
  "market": {
   "priceUsd": "0.0001673",
   "priceNative": "0.000004228",
-  "marketCap": 161314,
+  "marketCap": 161308,
   "liquidity": {
-   "base": 90009080,
-   "quote": 380.6431,
-   "usd": 30132.52
+   "base": 90009842,
+   "quote": 380.6399,
+   "usd": 30132.27
   },
   "volume": {
-   "h24": 1009.62,
-   "h6": 899.76,
-   "h1": 172.62
+   "h24": 1009.84,
+   "h6": 179.6
   },
   "txns": {
    "m5": {
@@ -21,29 +20,28 @@
     "sells": 0
    },
    "h1": {
-    "buys": 1,
-    "sells": 4
+    "buys": 0,
+    "sells": 0
    },
    "h6": {
-    "buys": 11,
-    "sells": 16
+    "buys": 2,
+    "sells": 6
    },
    "h24": {
     "buys": 16,
-    "sells": 19
+    "sells": 20
    }
   },
   "priceChange": {
-   "h1": -4.53,
-   "h6": 5.16,
-   "h24": 4.74
+   "h6": -4.58,
+   "h24": 5.69
   }
  },
  "chain": {
   "supply": 980184960.288401,
   "burned": 19815039.711599033,
   "burnPot": 0.0,
-  "eligible": 880652070.2905861
+  "eligible": 880651288.887527
  },
  "curve": {
   "buys": 97,
@@ -55,8 +53,8 @@
   "burned": 4571533.97771972
  },
  "pool": {
-  "taxedSwaps": 4442,
-  "taxedTokens": 60358457.692386284,
+  "taxedSwaps": 4444,
+  "taxedTokens": 60358477.335316114,
   "harvests": 1209,
   "toHolders": 34.62780708,
   "buybacks": 1,
@@ -65,9 +63,9 @@
  },
  "cashback": {
   "total": 36.27622002,
-  "claimed": 5.25750377,
-  "claims": 83,
-  "wallets": 36
+  "claimed": 6.77710282,
+  "claims": 89,
+  "wallets": 42
  },
  "recent": [
   {
@@ -156,7 +154,7 @@
   }
  ],
  "state": {
-  "scannedTo": 78268814,
+  "scannedTo": 78348311,
   "curve": {
    "buys": 97,
    "sells": 41,
@@ -165,8 +163,8 @@
    "buybackQuote": "154413943"
   },
   "pool": {
-   "taxedSwaps": 4442,
-   "taxedTokens": "60358457692386284960897198",
+   "taxedSwaps": 4444,
+   "taxedTokens": "60358477335316115286740939",
    "harvests": 1209,
    "toHolders": "3462780708",
    "toTreasury": "6579285103",
@@ -179,8 +177,8 @@
    "events": 1216
   },
   "claims": {
-   "n": 83,
-   "amount": "525750377",
+   "n": 89,
+   "amount": "677710282",
    "wallets": [
     "0x39e7c7c94fa8a57fb7c5780a8436a4956d65bd48",
     "0x4d4c8e2fe4eddde83be3c32c0d67fa46770553fa",
@@ -217,7 +215,13 @@
     "0x43bdfd750159718ef3b9bc3b16ae85d6d364c313",
     "0x8f38b00e968ddfba9b9724867d585395f6ef1ed6",
     "0xa16bbdb7498789fa6615c337da24055156fd6ca0",
-    "0xbaf97677743303cc13ae0c1cf14327aceaa5f651"
+    "0xbaf97677743303cc13ae0c1cf14327aceaa5f651",
+    "0xcc32727cb42740e6a4f0f9c8bf0eba584d9bd377",
+    "0x0f0a21bffcc5227a218a15aa0c29817442393eee",
+    "0xab59b3f411de6ec506f5721bb34e8c573f679395",
+    "0xccb09e51823ae0c3655fbc4d5afc123980f8d913",
+    "0xad40395bd7af5a13bb9040975e5f0caa754c0b00",
+    "0xfd7e55a555555c2f25053a38ec744de1afea4fa4"
    ]
   },
   "recent": [
